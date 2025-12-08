@@ -1,4 +1,4 @@
-package th.ac.kmutt.cpe.algorithm.thanaboon;
+package th.ac.kmutt.cpe.algorithm.thanaboon.image;
 
 import java.awt.image.BufferedImage;
 import java.awt.image.Raster;

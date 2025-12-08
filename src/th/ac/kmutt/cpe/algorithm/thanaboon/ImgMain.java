@@ -1,5 +1,7 @@
 package th.ac.kmutt.cpe.algorithm.thanaboon;
 
+import th.ac.kmutt.cpe.algorithm.thanaboon.image.Image;
+
 public class ImgMain {
 
     public static Image brighten(Image img, int n){
